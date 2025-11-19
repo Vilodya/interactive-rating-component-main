@@ -1,0 +1,144 @@
+@use 'reset';
+
+@use 'fonts';
+@use 'mixins' as *;
+
+@use 'button';
+@use 'footer';
+
+.body {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--main-font);
+  background-color: var(--grey-950);
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-300);
+}
+
+.hidden {
+  display: none;
+}
+
+.feedback-modal {
+  max-width: 327px;
+  border-radius: 15px;
+
+  color: var(--grey-500);
+  background: var(--main-gradient);
+
+  @media (min-width: 768px) {
+    max-width: 412px;
+    border-radius: 30px;
+  }
+
+  &__content--rating {
+    padding: 28px var(--spacing-300);
+
+    @media (min-width: 768px) {
+      padding: var(--spacing-400);
+    }
+  }
+
+  &__icon-wrapper {
+    width: var(--spacing-500);
+    height: var(--spacing-500);
+
+    @media (min-width: 768px) {
+      width: var(--spacing-600);
+      height: var(--spacing-600);
+    }
+  }
+
+  &__title {
+    @include text-preset-1;
+    margin-top: var(--spacing-300);
+    color: var(--white);
+
+    @media (min-width: 768px) {
+      margin-top: var(--spacing-400);
+    }
+  }
+
+  &__text {
+    @include text-preset-2;
+    margin-top: var(--spacing-200);
+  }
+
+  &__btn {
+    margin-top: var(--spacing-300);
+
+    @media (min-width: 768px) {
+      margin-top: var(--spacing-400);
+    }
+  }
+
+  // Styles of Second Screen
+  &__content--success {
+    padding: 35px var(--spacing-300);
+    text-align: center;
+
+    @media (min-width: 768px) {
+      padding: 41px var(--spacing-400);
+    }
+  }
+
+  &__image-wrapper {
+    width: 144px;
+    height: 96px;
+    margin: 0 auto;
+
+    @media (min-width: 768px) {
+      width: 162px;
+      height: 109px;
+    }
+  }
+
+  &__message {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 22px;
+    color: var(--orange);
+    @include text-preset-2;
+    margin-top: var(--spacing-300);
+    background-color: var(--grey-900);
+
+    @media (min-width: 768px) {
+      padding: 6px 20px;
+      margin-top: var(--spacing-400);
+    }
+  }
+}
+
+.rating-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--spacing-200);
+
+  &__button {
+    padding: 12px 16px;
+    border-radius: 50%;
+    background-color: var(--grey-900);
+    color: var(--grey-500);
+    @include text-preset-4;
+
+    @media (min-width: 768px) {
+      padding: 14px 20px 11px;
+    }
+
+    &:hover {
+      background-color: var(--white);
+      color: var(--grey-900);
+    }
+
+    &--active {
+      background-color: var(--orange);
+      color: var(--grey-900);
+    }
+  }
+}

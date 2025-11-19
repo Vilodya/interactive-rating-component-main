@@ -1,0 +1,15 @@
+@use 'mixins' as *;
+
+.primary-button {
+  @include text-preset-4;
+  width: 100%;
+  background-color: var(--orange);
+  color: var(--grey-950);
+  padding: 13px;
+  text-transform: uppercase;
+  border-radius: 26px;
+
+  &:hover {
+    background-color: var(--white);
+  }
+}

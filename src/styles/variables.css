@@ -1,0 +1,36 @@
+:root {
+  --grey-500: hsl(217, 12%, 63%);
+  --grey-900: hsl(213, 19%, 18%);
+  --grey-950: hsl(216, 12%, 8%);
+
+  --white: hsl(0, 100%, 100%);
+  --black: hsl(0, 0%, 0%);
+
+  --orange: hsl(25, 97%, 53%);
+
+  --main-gradient: linear-gradient(
+    to bottom,
+    hsl(215 20% 17%),
+    hsl(216 24% 12%)
+  );
+
+  --main-font: 'Overpass', Arial, sans-serif;
+  --font-weight-400: 400;
+  --font-weight-600: 600;
+  --font-weight-700: 700;
+
+  --font-size-base: 14px;
+  --font-size-sm: 15px;
+  --font-size-m: 16px;
+  --font-size-l: 24px;
+  --font-size-xl: 28px;
+
+  --spacing-100: 8px;
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+  --spacing-600: 48px;
+  --spacing-1300: 104px;
+  --spacing-1700: 136px;
+}

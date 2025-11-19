@@ -1,0 +1,54 @@
+@mixin text-base {
+  font-family: var(--main-font);
+}
+
+@mixin text-preset-1 {
+  @include text-base;
+  font-weight: var(--font-weight-700);
+  font-size: var(--font-size-l);
+  line-height: 30px;
+
+  @media (min-width: 768px) {
+    font-size: var(--font-size-xl);
+    line-height: 35px;
+  }
+}
+
+@mixin text-preset-2 {
+  @include text-base;
+  font-weight: var(--font-weight-400);
+  font-size: var(--font-size-base);
+  line-height: 22px;
+
+  @media (min-width: 768px) {
+    font-size: var(--font-size-sm);
+    line-height: 24px;
+  }
+}
+
+@mixin text-preset-3 {
+  @include text-base;
+  font-weight: var(--font-weight-700);
+  font-size: var(--font-size-base);
+  line-height: 18px;
+  letter-spacing: 1.87px;
+
+  @media (min-width: 768px) {
+  font-size: var(--font-size-m);
+  line-height: 24px;
+  letter-spacing: 2px;
+  }
+}
+
+@mixin text-preset-4 {
+  @include text-base;
+  font-weight: var(--font-weight-700);
+  line-height: 18px;
+  letter-spacing: 1.87px;
+
+  @media (min-width: 768px) {
+  font-weight: var(--font-weight-600);
+  line-height: 24px;
+  letter-spacing: 0.17px;
+  }
+}

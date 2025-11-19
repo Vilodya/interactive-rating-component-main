@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png+xml" href="/favicon-32x32.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>interactive-rating-component-main</title>
+  </head>
+  <body class="body">
+    <main class="main">
+      <article class="feedback-modal">
+        <div class="feedback-modal__content feedback-modal__content--rating">
+          <div class="feedback-modal__icon-wrapper">
+            <img src="public/images/icon-star.svg" alt="Star">
+          </div>
+          <h1 class="feedback-modal__title">How did we do?</h1>
+          <p class="feedback-modal__text">Please let us know how we did with your support request. All feedback is appreciated to help us improve our offering!</p>
+          <div class="rating-container">
+            <button class="rating-container__button" type="button" data-rating="1">1</button>
+            <button class="rating-container__button" type="button" data-rating="2">2</button>
+            <button class="rating-container__button" type="button" data-rating="3">3</button>
+            <button class="rating-container__button" type="button" data-rating="4">4</button>
+            <button class="rating-container__button" type="button" data-rating="5">5</button>
+          </div>
+          <button class="feedback-modal__btn primary-button" type="submit">Submit</button>
+        </div>
+        <div class="feedback-modal__content feedback-modal__content--success hidden">
+          <div class="feedback-modal__image-wrapper">
+            <img src="public/images/success-image.png" alt="Image of Bank Terminal">
+          </div>
+          <div class="feedback-modal__message">You selected <span class="feedback-modal__result"></span> out of 5</div>
+          <h1 class="feedback-modal__title">Thank you!</h1>
+          <p class="feedback-modal__text">We appreciate you taking the time to give a rating. If you ever need more support, don’t hesitate to get in touch!</p>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <div class="attribution">
+        Challenge by <a class="attribution__link" href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+        Coded by <a class="attribution__link" href="https://github.com/Vilodya" target="_blank">Vilodya</a>.
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
